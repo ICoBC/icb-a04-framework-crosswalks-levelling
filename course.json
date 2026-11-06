@@ -1,0 +1,33 @@
+{
+  "course_id": "ICB-A04",
+  "repository": "icb-a04-framework-crosswalks-levelling",
+  "repository_url": "https://github.com/ICoBC/icb-a04-framework-crosswalks-levelling",
+  "title": "Framework Crosswalks and Levelling",
+  "subtitle": "Where corporate and education alignment meet.",
+  "version": "1.0.0",
+  "series": "Advanced",
+  "skill": "Skills taxonomies and alignment",
+  "level": "4",
+  "level_name": "Assure",
+  "stage": "A",
+  "stage_name": "Ability",
+  "alignment_code": "ICSF-SKTX-L4-A",
+  "badge_name": "Framework Crosswalks and Levelling (Ability, L4)",
+  "hours": "10",
+  "language": "en-GB",
+  "licence": "CC BY 4.0",
+  "licensor": "International Council on Badges and Credentials e.V.",
+  "web": "https://academy.icobc.net/courses/icb-a04/",
+  "parts": [
+    "About this course",
+    "Crosswalk methods",
+    "Levelling",
+    "Governance",
+    "Validation",
+    "Maintenance when frameworks change",
+    "Assessment and badge",
+    "Sources and further reading"
+  ],
+  "final_questions": 10,
+  "practice_questions": 20
+}
