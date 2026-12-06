@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Crosswalk workflow</title>
+  <desc>Five steps in a row: scope, candidate links, expert decision, decision log, publish with version. A navy arrow runs from each step to the next. A cyan box below the candidate step is labelled AI suggestions and an orange box below the decision step is labelled expert accepts or rejects.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">
+    <rect x="20" y="130" width="130" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="85" y="170">1 Scope</text>
+    <rect x="175" y="130" width="130" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="240" y="162">2 Candidate</text>
+    <text x="240" y="182">links</text>
+    <rect x="330" y="130" width="130" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="395" y="162">3 Expert</text>
+    <text x="395" y="182">decision</text>
+    <rect x="485" y="130" width="130" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="550" y="162">4 Decision</text>
+    <text x="550" y="182">log</text>
+    <rect x="640" y="130" width="140" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="710" y="162">5 Publish with</text>
+    <text x="710" y="182">version</text>
+    <g stroke="#02375B" stroke-width="2" fill="none">
+      <path d="M150 165 H173"/><path d="M305 165 H328"/><path d="M460 165 H483"/><path d="M615 165 H638"/>
+    </g>
+    <g fill="#02375B">
+      <path d="M173 160 L173 170 L181 165 Z"/><path d="M328 160 L328 170 L336 165 Z"/><path d="M483 160 L483 170 L491 165 Z"/><path d="M638 160 L638 170 L646 165 Z"/>
+    </g>
+    <rect x="175" y="260" width="130" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+    <text x="240" y="287">AI suggestions</text>
+    <text x="240" y="307">(candidates)</text>
+    <rect x="330" y="260" width="130" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+    <text x="395" y="287">Expert accepts</text>
+    <text x="395" y="307">or rejects</text>
+    <path d="M240 200 V258" stroke="#4F6576" stroke-width="2"/>
+    <path d="M395 200 V258" stroke="#4F6576" stroke-width="2"/>
+    <text x="400" y="390" fill="#4F6576">Every decision is recorded with relation, rationale, decider and date.</text>
+  </g>
+</svg>

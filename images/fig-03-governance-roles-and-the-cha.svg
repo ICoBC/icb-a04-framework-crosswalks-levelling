@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Governance roles and the change request flow</title>
+  <desc>On the left, a navy box labelled taxonomy owner sits above three boxes: steward, subject experts and users. On the right, a row of five boxes shows the change request flow: submit, triage, review, decide, release. Arrows link the boxes in order.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">
+    <rect x="40" y="40" width="200" height="60" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+    <text x="140" y="76" fill="#FFFFFF">Taxonomy owner</text>
+    <rect x="40" y="150" width="200" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+    <text x="140" y="181">Steward</text>
+    <rect x="40" y="225" width="200" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+    <text x="140" y="256">Subject experts</text>
+    <rect x="40" y="300" width="200" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+    <text x="140" y="331">Users (teams, systems)</text>
+    <path d="M140 100 V148" stroke="#02375B" stroke-width="2"/>
+    <rect x="290" y="150" width="90" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="335" y="185">Submit</text>
+    <rect x="395" y="150" width="90" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="440" y="185">Triage</text>
+    <rect x="500" y="150" width="90" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="545" y="185">Review</text>
+    <rect x="605" y="150" width="90" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="650" y="185">Decide</text>
+    <rect x="710" y="150" width="80" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="750" y="185">Release</text>
+    <g stroke="#02375B" stroke-width="2"><path d="M380 180 H393"/><path d="M485 180 H498"/><path d="M590 180 H603"/><path d="M695 180 H708"/></g>
+    <text x="540" y="260" fill="#4F6576">Every decision and its reason is recorded.</text>
+    <text x="540" y="285" fill="#4F6576">Release note goes to all users.</text>
+  </g>
+</svg>

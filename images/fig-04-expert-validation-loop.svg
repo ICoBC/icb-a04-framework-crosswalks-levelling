@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Expert validation loop</title>
+  <desc>A loop of four boxes. Draft crosswalk in navy leads to expert review in cyan, then to resolve and update in orange, then to validated version in lime, with an arrow back from the validated version to the draft labelled next framework change.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">
+    <rect x="60" y="80" width="200" height="70" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+    <text x="160" y="121" fill="#FFFFFF">Draft crosswalk</text>
+    <rect x="540" y="80" width="200" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+    <text x="640" y="121">Expert review</text>
+    <rect x="540" y="280" width="200" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+    <text x="640" y="321">Resolve and update</text>
+    <rect x="60" y="280" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+    <text x="160" y="321">Validated version</text>
+    <g stroke="#02375B" stroke-width="2" fill="none">
+      <path d="M260 115 H538"/><path d="M640 150 V278"/><path d="M540 315 H262"/><path d="M160 278 V152"/>
+    </g>
+    <g fill="#02375B">
+      <path d="M538 110 L538 120 L546 115 Z"/><path d="M635 278 L645 278 L640 270 Z"/><path d="M262 310 L262 320 L254 315 Z"/><path d="M155 152 L165 152 L160 160 Z"/>
+    </g>
+    <text x="400" y="100" fill="#4F6576">Send rows and rationale</text>
+    <text x="400" y="340" fill="#4F6576">Record decisions</text>
+    <text x="160" y="220" fill="#4F6576">Next framework change</text>
+    <text x="160" y="240" fill="#4F6576">starts a new draft</text>
+  </g>
+</svg>

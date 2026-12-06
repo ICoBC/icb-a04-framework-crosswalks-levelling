@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Version timeline of a framework and its crosswalk</title>
+  <desc>Two horizontal timelines. The upper line shows framework versions as cyan markers: version A, version B, and a dashed marker labelled consultation, not released. The lower line shows crosswalk versions as navy markers: v1.0 built on version A, v1.1 validated, and v2.0 built on version B. Dashed lines connect each crosswalk version to the framework version it uses.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">
+    <text x="400" y="40">Framework versions and crosswalk versions over time</text>
+    <path d="M60 130 H740" stroke="#D8E2E9" stroke-width="2"/>
+    <path d="M60 330 H740" stroke="#D8E2E9" stroke-width="2"/>
+    <text x="60" y="105" text-anchor="start">Framework</text>
+    <text x="60" y="305" text-anchor="start">Crosswalk</text>
+    <rect x="140" y="110" width="110" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="195" y="136">Version A</text>
+    <rect x="360" y="110" width="110" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="415" y="136">Version B</text>
+    <rect x="580" y="110" width="150" height="40" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/><text x="655" y="130">Consultation</text><text x="655" y="147" fill="#4F6576">not released</text>
+    <rect x="120" y="310" width="90" height="40" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/><text x="165" y="336" fill="#FFFFFF">v1.0</text>
+    <rect x="240" y="310" width="110" height="40" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/><text x="295" y="336">v1.1 validated</text>
+    <rect x="400" y="310" width="90" height="40" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/><text x="445" y="336" fill="#FFFFFF">v2.0</text>
+    <g stroke="#4F6576" stroke-width="2" stroke-dasharray="6 4">
+      <path d="M165 150 V308"/><path d="M295 150 V308"/><path d="M445 150 V308"/>
+    </g>
+    <text x="400" y="410" fill="#4F6576">Each crosswalk version names the framework versions it was built on.</text>
+  </g>
+</svg>

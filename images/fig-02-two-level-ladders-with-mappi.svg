@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Two level ladders with mapping lines</title>
+  <desc>Two ladders side by side. The left ladder is labelled responsibility-based scale and has five rungs, 1 to 5, in orange. The right ladder is labelled learning-based scale and has five rungs, 1 to 5, in cyan. Navy mapping lines connect rung 3 and rung 4 on the left to rung 4 on the right, and rung 2 on the left to rung 3 on the right, showing that matching numbers do not always connect.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">
+    <text x="170" y="40">Responsibility-based scale</text>
+    <text x="630" y="40">Learning-based scale</text>
+    <rect x="90" y="70" width="160" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="170" y="101">Level 5</text>
+    <rect x="90" y="140" width="160" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="170" y="171">Level 4</text>
+    <rect x="90" y="210" width="160" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="170" y="241">Level 3</text>
+    <rect x="90" y="280" width="160" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="170" y="311">Level 2</text>
+    <rect x="90" y="350" width="160" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="170" y="381">Level 1</text>
+    <rect x="550" y="70" width="160" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="630" y="101">Level 5</text>
+    <rect x="550" y="140" width="160" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="630" y="171">Level 4</text>
+    <rect x="550" y="210" width="160" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="630" y="241">Level 3</text>
+    <rect x="550" y="280" width="160" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="630" y="311">Level 2</text>
+    <rect x="550" y="350" width="160" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="630" y="381">Level 1</text>
+    <g stroke="#02375B" stroke-width="2" fill="none">
+      <path d="M250 235 L550 165"/>
+      <path d="M250 165 L550 165"/>
+      <path d="M250 305 L550 235"/>
+    </g>
+    <text x="400" y="150" fill="#4F6576">Matching numbers do not always connect</text>
+  </g>
+</svg>

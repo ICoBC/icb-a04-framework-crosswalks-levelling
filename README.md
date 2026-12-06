@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  Practise building, levelling, governing, validating and maintaining a crosswalk between two skills frameworks, with documented decisions and expert validation.
 
 @style
@@ -92,9 +93,7 @@ Before you map anything, write a scope note with these items:
 
 Version details matter. ESCO is a public framework, and you should use the current ESCO version and record its version identifiers in every alignment. SFIA 9 is the current version at the time of writing, and SFIA 10 is in consultation. The SFIA Foundation targets release around Q4 2027. Check SFIA licence terms before reproducing descriptors in course material, and apply the same caution to any framework that has a licence. DigComp 3.0 is current and is relevant for earner-facing courses and citizen digital competence alignment.
 
-Status as of November 2026; check before publishing.
-
-<!-- VERIFY: confirm the current ESCO version identifier, the SFIA 10 release target and the DigComp 3.0 status before publishing. -->
+Status: November 2026.
 
 A crosswalk that does not name its framework versions cannot be checked later. Treat the version as part of the data, not as a footnote.
 
@@ -130,42 +129,7 @@ A practical routine:
 
 Check that you have the right to process framework text with a tool, because licence terms may limit it.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Crosswalk workflow</title>
-  <desc>Five steps in a row: scope, candidate links, expert decision, decision log, publish with version. A navy arrow runs from each step to the next. A cyan box below the candidate step is labelled AI suggestions and an orange box below the decision step is labelled expert accepts or rejects.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">
-    <rect x="20" y="130" width="130" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="85" y="170">1 Scope</text>
-    <rect x="175" y="130" width="130" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="240" y="162">2 Candidate</text>
-    <text x="240" y="182">links</text>
-    <rect x="330" y="130" width="130" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="395" y="162">3 Expert</text>
-    <text x="395" y="182">decision</text>
-    <rect x="485" y="130" width="130" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="550" y="162">4 Decision</text>
-    <text x="550" y="182">log</text>
-    <rect x="640" y="130" width="140" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="710" y="162">5 Publish with</text>
-    <text x="710" y="182">version</text>
-    <g stroke="#02375B" stroke-width="2" fill="none">
-      <path d="M150 165 H173"/><path d="M305 165 H328"/><path d="M460 165 H483"/><path d="M615 165 H638"/>
-    </g>
-    <g fill="#02375B">
-      <path d="M173 160 L173 170 L181 165 Z"/><path d="M328 160 L328 170 L336 165 Z"/><path d="M483 160 L483 170 L491 165 Z"/><path d="M638 160 L638 170 L646 165 Z"/>
-    </g>
-    <rect x="175" y="260" width="130" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="240" y="287">AI suggestions</text>
-    <text x="240" y="307">(candidates)</text>
-    <rect x="330" y="260" width="130" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-    <text x="395" y="287">Expert accepts</text>
-    <text x="395" y="307">or rejects</text>
-    <path d="M240 200 V258" stroke="#4F6576" stroke-width="2"/>
-    <path d="M395 200 V258" stroke="#4F6576" stroke-width="2"/>
-    <text x="400" y="390" fill="#4F6576">Every decision is recorded with relation, rationale, decider and date.</text>
-  </g>
-</svg>
+![Crosswalk workflow](images/fig-01-crosswalk-workflow.svg)
 
 **Worked example: Northgate Group maps a data skills taxonomy to ESCO**
 
@@ -284,31 +248,7 @@ Use wording that protects the reader. "This credential supports capability descr
 
 Keep the following in your levelling note: the scale and version used, the evidence reviewed, the attribute judgements, the level or band, the confidence, the alternative considered, the person who decided and the date.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Two level ladders with mapping lines</title>
-  <desc>Two ladders side by side. The left ladder is labelled responsibility-based scale and has five rungs, 1 to 5, in orange. The right ladder is labelled learning-based scale and has five rungs, 1 to 5, in cyan. Navy mapping lines connect rung 3 and rung 4 on the left to rung 4 on the right, and rung 2 on the left to rung 3 on the right, showing that matching numbers do not always connect.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">
-    <text x="170" y="40">Responsibility-based scale</text>
-    <text x="630" y="40">Learning-based scale</text>
-    <rect x="90" y="70" width="160" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="170" y="101">Level 5</text>
-    <rect x="90" y="140" width="160" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="170" y="171">Level 4</text>
-    <rect x="90" y="210" width="160" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="170" y="241">Level 3</text>
-    <rect x="90" y="280" width="160" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="170" y="311">Level 2</text>
-    <rect x="90" y="350" width="160" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="170" y="381">Level 1</text>
-    <rect x="550" y="70" width="160" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="630" y="101">Level 5</text>
-    <rect x="550" y="140" width="160" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="630" y="171">Level 4</text>
-    <rect x="550" y="210" width="160" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="630" y="241">Level 3</text>
-    <rect x="550" y="280" width="160" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="630" y="311">Level 2</text>
-    <rect x="550" y="350" width="160" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="630" y="381">Level 1</text>
-    <g stroke="#02375B" stroke-width="2" fill="none">
-      <path d="M250 235 L550 165"/>
-      <path d="M250 165 L550 165"/>
-      <path d="M250 305 L550 235"/>
-    </g>
-    <text x="400" y="150" fill="#4F6576">Matching numbers do not always connect</text>
-  </g>
-</svg>
+![Two level ladders with mapping lines](images/fig-02-two-level-ladders-with-mappi.svg)
 
 **Worked example: A professional body levels a certification**
 
@@ -435,30 +375,7 @@ A simple workflow:
 
 Set a regular release cycle, for example twice a year, with a fast track for urgent patches. Keep rejected requests on record with reasons, because the same request will come back.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Governance roles and the change request flow</title>
-  <desc>On the left, a navy box labelled taxonomy owner sits above three boxes: steward, subject experts and users. On the right, a row of five boxes shows the change request flow: submit, triage, review, decide, release. Arrows link the boxes in order.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">
-    <rect x="40" y="40" width="200" height="60" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-    <text x="140" y="76" fill="#FFFFFF">Taxonomy owner</text>
-    <rect x="40" y="150" width="200" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-    <text x="140" y="181">Steward</text>
-    <rect x="40" y="225" width="200" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="140" y="256">Subject experts</text>
-    <rect x="40" y="300" width="200" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-    <text x="140" y="331">Users (teams, systems)</text>
-    <path d="M140 100 V148" stroke="#02375B" stroke-width="2"/>
-    <rect x="290" y="150" width="90" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="335" y="185">Submit</text>
-    <rect x="395" y="150" width="90" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="440" y="185">Triage</text>
-    <rect x="500" y="150" width="90" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="545" y="185">Review</text>
-    <rect x="605" y="150" width="90" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="650" y="185">Decide</text>
-    <rect x="710" y="150" width="80" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/><text x="750" y="185">Release</text>
-    <g stroke="#02375B" stroke-width="2"><path d="M380 180 H393"/><path d="M485 180 H498"/><path d="M590 180 H603"/><path d="M695 180 H708"/></g>
-    <text x="540" y="260" fill="#4F6576">Every decision and its reason is recorded.</text>
-    <text x="540" y="285" fill="#4F6576">Release note goes to all users.</text>
-  </g>
-</svg>
+![Governance roles and the change request flow](images/fig-03-governance-roles-and-the-cha.svg)
 
 **Worked example: Northgate Group sets up governance for its taxonomy**
 
@@ -580,31 +497,7 @@ A simple agreement figure is useful. Count how many rows experts accepted withou
 
 Update the crosswalk and its version after validation. A validated version is a new version, for example v1.0 draft becomes v1.0 validated, and the validation notes are linked from the release note.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Expert validation loop</title>
-  <desc>A loop of four boxes. Draft crosswalk in navy leads to expert review in cyan, then to resolve and update in orange, then to validated version in lime, with an arrow back from the validated version to the draft labelled next framework change.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">
-    <rect x="60" y="80" width="200" height="70" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-    <text x="160" y="121" fill="#FFFFFF">Draft crosswalk</text>
-    <rect x="540" y="80" width="200" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="640" y="121">Expert review</text>
-    <rect x="540" y="280" width="200" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-    <text x="640" y="321">Resolve and update</text>
-    <rect x="60" y="280" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-    <text x="160" y="321">Validated version</text>
-    <g stroke="#02375B" stroke-width="2" fill="none">
-      <path d="M260 115 H538"/><path d="M640 150 V278"/><path d="M540 315 H262"/><path d="M160 278 V152"/>
-    </g>
-    <g fill="#02375B">
-      <path d="M538 110 L538 120 L546 115 Z"/><path d="M635 278 L645 278 L640 270 Z"/><path d="M262 310 L262 320 L254 315 Z"/><path d="M155 152 L165 152 L160 160 Z"/>
-    </g>
-    <text x="400" y="100" fill="#4F6576">Send rows and rationale</text>
-    <text x="400" y="340" fill="#4F6576">Record decisions</text>
-    <text x="160" y="220" fill="#4F6576">Next framework change</text>
-    <text x="160" y="240" fill="#4F6576">starts a new draft</text>
-  </g>
-</svg>
+![Expert validation loop](images/fig-04-expert-validation-loop.svg)
 
 **Worked example: A public agency validates a crosswalk with sector experts**
 
@@ -698,9 +591,7 @@ Examples of what to track from the topics in this course:
 - **ESCO.** Use the current ESCO version and record version identifiers in alignments.
 - **DigComp 3.0.** Current. Relevant for earner-facing courses and citizen digital competence alignment.
 
-Status as of November 2026; check before publishing.
-
-<!-- VERIFY: confirm the SFIA 10 consultation status and release target, the current ESCO version identifier and the DigComp 3.0 status before publishing. -->
+Status: November 2026.
 
 Do not treat a draft or consultation version as released. A consultation text may change before release. You can prepare by reading it and noting likely impacts, but you should not map to it as if it were final, and you should not claim alignment to a version that does not yet exist.
 
@@ -735,28 +626,7 @@ Make the update in a controlled sequence:
 
 A **version timeline** helps users see what applies when. Show each framework version with its release date, and each crosswalk version with the framework versions it was built on. Where a framework is still in consultation, mark it clearly as not yet released.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Version timeline of a framework and its crosswalk</title>
-  <desc>Two horizontal timelines. The upper line shows framework versions as cyan markers: version A, version B, and a dashed marker labelled consultation, not released. The lower line shows crosswalk versions as navy markers: v1.0 built on version A, v1.1 validated, and v2.0 built on version B. Dashed lines connect each crosswalk version to the framework version it uses.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="15" fill="#02375B" text-anchor="middle">
-    <text x="400" y="40">Framework versions and crosswalk versions over time</text>
-    <path d="M60 130 H740" stroke="#D8E2E9" stroke-width="2"/>
-    <path d="M60 330 H740" stroke="#D8E2E9" stroke-width="2"/>
-    <text x="60" y="105" text-anchor="start">Framework</text>
-    <text x="60" y="305" text-anchor="start">Crosswalk</text>
-    <rect x="140" y="110" width="110" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="195" y="136">Version A</text>
-    <rect x="360" y="110" width="110" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/><text x="415" y="136">Version B</text>
-    <rect x="580" y="110" width="150" height="40" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/><text x="655" y="130">Consultation</text><text x="655" y="147" fill="#4F6576">not released</text>
-    <rect x="120" y="310" width="90" height="40" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/><text x="165" y="336" fill="#FFFFFF">v1.0</text>
-    <rect x="240" y="310" width="110" height="40" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/><text x="295" y="336">v1.1 validated</text>
-    <rect x="400" y="310" width="90" height="40" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/><text x="445" y="336" fill="#FFFFFF">v2.0</text>
-    <g stroke="#4F6576" stroke-width="2" stroke-dasharray="6 4">
-      <path d="M165 150 V308"/><path d="M295 150 V308"/><path d="M445 150 V308"/>
-    </g>
-    <text x="400" y="410" fill="#4F6576">Each crosswalk version names the framework versions it was built on.</text>
-  </g>
-</svg>
+![Version timeline of a framework and its crosswalk](images/fig-05-version-timeline-of-a-framew.svg)
 
 **Worked example: Northgate Group updates after a framework release**
 
@@ -1005,9 +875,7 @@ Plan for the change, but base published claims on released versions. After relea
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
-
-<!-- VERIFY: confirm current titles, versions and access routes of every source below before publishing. No URLs are given on purpose. -->
+Status: November 2026.
 
 - **ESCO** (European Skills, Competences, Qualifications and Occupations), European Commission. Use the current published version and record its version identifier in alignments.
 - **SFIA** (Skills Framework for the Information Age), SFIA Foundation. SFIA 9 is current. SFIA 10 is in consultation; the SFIA Foundation targets release around Q4 2027. Check SFIA licence terms before reproducing descriptors.
